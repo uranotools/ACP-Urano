@@ -26,4 +26,4 @@ The agent never outputs a raw ID like `99821`. Instead, it outputs a pointer: `$
 ARP is designed to sit between an **Agent Orchestration Layer** (the LLM) and a **Modular Plugin Layer** (the business logic). It leverages a mapping system to translate generic AI requests into specific system fields.
 
 ---
-*Generic implementation of a high-security AI reference protocol.*
+*Generic implementation of a high-security AI reference protocol. Licensed under **Apache License 2.0**.*
